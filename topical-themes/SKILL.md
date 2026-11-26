@@ -1,15 +1,6 @@
 ---
 name: topical-themes
-description: >
-  Find a brand's topical themes and score them so you know which SEO funnel (topic cluster) to
-  build first. Finds themes of four types (business differentiators, product or service features,
-  pain points the brand solves, and topics it wants to be known for), scores each from 1 to 5 on
-  business value, expertise and demand, and writes a ranked table to a Claude Doc the user can edit.
-  Use when someone says "/topical-themes <brand>", "find topical themes", "prioritize topical
-  themes", "score my themes", "which cluster should I build first", or asks what topics a brand
-  should build content around. Not for keyword research on single articles or for writing content.
-argument-hint: "<brand> [website] [customer journey Doc link] [Claude Doc link]"
-user-invocable: true
+description: Find a brand's topical themes and score them so you know which SEO funnel (topic cluster) to build first. Finds themes of four types (business differentiators, product or service features, pain points the brand solves, and topics it wants to be known for), scores each from 1 to 5 on business value, expertise and demand, and writes a ranked table to a Claude Doc the user can edit. Use when someone says "/topical-themes [brand]", "find topical themes", "prioritize topical themes", "score my themes", "which cluster should I build first", or asks what topics a brand should build content around. Not for keyword research on single articles or for writing content.
 ---
 
 # Topical themes

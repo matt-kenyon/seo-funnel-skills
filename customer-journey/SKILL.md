@@ -1,14 +1,6 @@
 ---
 name: customer-journey
-description: >
-  Build a five-stage customer journey map for a brand, from the first need through
-  the final purchase or commitment, as a single table in a Claude Doc. The user only
-  has to name the brand; the skill researches the rest and asks the questions it
-  needs. Use when someone says "/customer-journey <brand>", "build a customer journey",
-  "map the customer journey for <brand>", or asks how a brand's customers get from a
-  need to buying. Not for keyword research, page mapping or content plans.
-argument-hint: "<brand> [website] [\"offer; final commitment\"] [Claude Doc link]"
-user-invocable: true
+description: Build a five-stage customer journey map for a brand, from the first need through the final purchase or commitment, as a single table in a Claude Doc. The user only has to name the brand; the skill researches the rest and asks the questions it needs. Use when someone says "/customer-journey [brand]", "build a customer journey", "map the customer journey for [brand]", or asks how a brand's customers get from a need to buying. Not for keyword research, page mapping or content plans.
 ---
 
 # Customer journey
